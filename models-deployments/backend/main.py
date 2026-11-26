@@ -15,6 +15,8 @@ from lib.db import connection as db
 from api.rest.routes import api_router
 from core.pulsewire_setup import pulsewire
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Startup and shutdown events"""

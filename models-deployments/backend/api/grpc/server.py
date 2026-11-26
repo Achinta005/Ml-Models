@@ -19,6 +19,8 @@ def serve() -> None:
     from api.grpc.traceum.servicer import TraceumUpliftServicer
     from api.grpc.polymind.servicer import PolyMindServicer
     
+import utils.transport
+import utils.session
     server = grpc.server(futures.ThreadPoolExecutor(max_workers=10))
 
     traceum_pb2_grpc.add_TraceumUpliftServicer_to_server(TraceumUpliftServicer(), server)
