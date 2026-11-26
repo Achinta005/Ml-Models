@@ -1,3 +1,5 @@
 models
 
 app.log
+config.bat
+node_modules
